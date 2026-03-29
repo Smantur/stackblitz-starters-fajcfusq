@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { Menu } from './menu/menu';
+import {Dashboard} from './dashboard/dashboard'
+
 
 
 @Component({
   selector: 'app-app',
-  imports: [Menu],
+  imports: [Dashboard],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
