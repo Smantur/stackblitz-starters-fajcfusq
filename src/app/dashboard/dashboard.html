@@ -1,0 +1,36 @@
+<h2>Dashboard</h2>
+
+<section class="stats">
+  <div class="stat-card">
+    <p>Total Users</p>
+    <h3>{{ stats.totalUsers }}</h3>
+  </div>
+
+  <div class="stat-card">
+    <p>Active Users</p>
+    <h3>{{ stats.activeUsers }}</h3>
+  </div>
+
+  <div class="stat-card">
+    <p>Revenue</p>
+    <h3>₹ {{ stats.revenue }}</h3>
+  </div>
+
+  <div class="stat-card">
+    <p>Pending Tasks</p>
+    <h3>{{ stats.pendingTasks }}</h3>
+  </div>
+</section>
+
+<section class="activity">
+  <h3>Recent Activities</h3>
+
+  @for (activity of activities; track activity.id) {
+    <div class="activity-row">
+      <span>{{ activity.title }}</span>
+      <span>{{ activity.status }}</span>
+      <span>{{ activity.date }}</span>
+    </div>
+  }
+  <p>Completed Activities: {{ completionCount }}</p>
+</section>
